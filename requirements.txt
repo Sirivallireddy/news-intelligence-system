@@ -1,0 +1,8 @@
+requests
+python-dotenv
+numpy
+scikit-learn
+sentence-transformers
+faiss-cpu
+ollama
+matplotlib
